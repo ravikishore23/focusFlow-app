@@ -1,8 +1,8 @@
-﻿# CleverFox
+# Focus Flow
 
-CleverFox is a study and productivity workspace for the browser and desktop. It brings focus timers, tasks, notes, scheduling, media tools, and the Fox AI assistant into one study room.
+Focus Flow is a study and productivity workspace for the browser and desktop. It brings focus timers, tasks, notes, scheduling, media tools, and the Fox AI assistant into one study room.
 
-Some package names and interface labels still use **Focus Flow**, the project's earlier name.
+The project was previously named CleverFox. Some existing database names and local storage paths retain that name for compatibility.
 
 ## Features
 
@@ -171,7 +171,7 @@ The root build does not compile the backend or create a distributable desktop in
 ## Project structure
 
 ```text
-cleverFox-app/
+focusFlow-app/
 |-- client/
 |   |-- public/                 Static assets
 |   |-- src/
