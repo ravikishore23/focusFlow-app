@@ -14,6 +14,109 @@ The project was previously named CleverFox. Some existing database names and loc
 - **Media tools:** music, Spotify integration, video sessions, and image or video backgrounds.
 - **Desktop workspace:** an Electron wrapper with local file and process integrations.
 
+## Screenshots
+
+Explore the Focus Flow workspace and its study tools. These screenshots were captured before the rename, so some window titles and labels still show CleverFox.
+
+![Study room and tool dock](docs/screenshots/screenshot-01.png)
+
+| | |
+| --- | --- |
+| **Focus timer**<br>![Focus timer](docs/screenshots/screenshot-02.png) | **Task list after creation**<br>![Task list after creation](docs/screenshots/screenshot-12.png) |
+| **Task progress charts**<br>![Task progress charts](docs/screenshots/screenshot-16.png) | **Notes grid**<br>![Notes grid](docs/screenshots/screenshot-19.png) |
+| **Create or join a video session**<br>![Create or join a video session](docs/screenshots/screenshot-25.png) | **Scheduled calendar event**<br>![Scheduled calendar event](docs/screenshots/screenshot-29.png) |
+| **Fox AI welcome screen**<br>![Fox AI welcome screen](docs/screenshots/screenshot-30.png) | **Generated PDF download**<br>![Generated PDF download](docs/screenshots/screenshot-39.png) |
+
+<details>
+<summary>Study room and timer: more screenshots</summary>
+
+| | |
+| --- | --- |
+| **Break timer**<br>![Break timer](docs/screenshots/screenshot-03.png) | **Compact tool dock**<br>![Compact tool dock](docs/screenshots/screenshot-04.png) |
+| **Focus session running**<br>![Focus session running](docs/screenshots/screenshot-05.png) | **Compact break timer**<br>![Compact break timer](docs/screenshots/screenshot-06.png) |
+
+</details>
+
+<details>
+<summary>Tasks and progress: more screenshots</summary>
+
+| | |
+| --- | --- |
+| **Task workspace**<br>![Task workspace](docs/screenshots/screenshot-07.png) | **New task date picker**<br>![New task date picker](docs/screenshots/screenshot-08.png) |
+| **Task priority selection**<br>![Task priority selection](docs/screenshots/screenshot-09.png) | **Task reminder options**<br>![Task reminder options](docs/screenshots/screenshot-10.png) |
+| **Task description**<br>![Task description](docs/screenshots/screenshot-11.png) | **Tasks due today**<br>![Tasks due today](docs/screenshots/screenshot-13.png) |
+| **Pending tasks**<br>![Pending tasks](docs/screenshots/screenshot-14.png) | **Completed tasks**<br>![Completed tasks](docs/screenshots/screenshot-15.png) |
+
+</details>
+
+<details>
+<summary>Smart Notes: more screenshots</summary>
+
+| | |
+| --- | --- |
+| **Smart Notes overview**<br>![Smart Notes overview](docs/screenshots/screenshot-17.png) | **Create a note**<br>![Create a note](docs/screenshots/screenshot-18.png) |
+| **Pinned notes**<br>![Pinned notes](docs/screenshots/screenshot-20.png) | **Note card actions**<br>![Note card actions](docs/screenshots/screenshot-21.png) |
+| **Read a note**<br>![Read a note](docs/screenshots/screenshot-22.png) |  |
+
+</details>
+
+<details>
+<summary>Music, video, backgrounds, and calendar: more screenshots</summary>
+
+| | |
+| --- | --- |
+| **Music and focus timer**<br>![Music and focus timer](docs/screenshots/screenshot-23.png) | **Music playback controls**<br>![Music playback controls](docs/screenshots/screenshot-24.png) |
+| **Background selection: anime road**<br>![Background selection: anime road](docs/screenshots/screenshot-26.png) | **Background selection: nature**<br>![Background selection: nature](docs/screenshots/screenshot-27.png) |
+| **Calendar and event form**<br>![Calendar and event form](docs/screenshots/screenshot-28.png) |  |
+
+</details>
+
+<details>
+<summary>Fox AI chat, search, and agent mode: more screenshots</summary>
+
+| | |
+| --- | --- |
+| **Fox AI full-screen view**<br>![Fox AI full-screen view](docs/screenshots/screenshot-31.png) | **Web search enabled**<br>![Web search enabled](docs/screenshots/screenshot-32.png) |
+| **Agent mode enabled**<br>![Agent mode enabled](docs/screenshots/screenshot-33.png) | **Chat response**<br>![Chat response](docs/screenshots/screenshot-34.png) |
+| **Learning conversation**<br>![Learning conversation](docs/screenshots/screenshot-35.png) | **Study guide response**<br>![Study guide response](docs/screenshots/screenshot-36.png) |
+
+</details>
+
+<details>
+<summary>Generate PDFs and save notes from chat: more screenshots</summary>
+
+| | |
+| --- | --- |
+| **Request a PDF**<br>![Request a PDF](docs/screenshots/screenshot-37.png) | **Review file generation permission**<br>![Review file generation permission](docs/screenshots/screenshot-38.png) |
+| **Save PDF dialog**<br>![Save PDF dialog](docs/screenshots/screenshot-40.png) | **Request a note from chat**<br>![Request a note from chat](docs/screenshots/screenshot-41.png) |
+| **Review note creation permission**<br>![Review note creation permission](docs/screenshots/screenshot-42.png) | **Note creation complete**<br>![Note creation complete](docs/screenshots/screenshot-43.png) |
+| **Open generated note in Smart Notes**<br>![Open generated note in Smart Notes](docs/screenshots/screenshot-44.png) | **Read generated study notes**<br>![Read generated study notes](docs/screenshots/screenshot-45.png) |
+
+</details>
+
+<details>
+<summary>Learning resources and attachments: more screenshots</summary>
+
+| | |
+| --- | --- |
+| **Learning resource links**<br>![Learning resource links](docs/screenshots/screenshot-46.png) | **Open a learning video**<br>![Open a learning video](docs/screenshots/screenshot-47.png) |
+| **Browse a learning channel**<br>![Browse a learning channel](docs/screenshots/screenshot-48.png) | **Learning channel full-screen view**<br>![Learning channel full-screen view](docs/screenshots/screenshot-49.png) |
+| **Attach a PDF to chat**<br>![Attach a PDF to chat](docs/screenshots/screenshot-50.png) | **PDF attachment conversation**<br>![PDF attachment conversation](docs/screenshots/screenshot-51.png) |
+
+</details>
+
+<details>
+<summary>Code generation and development: more screenshots</summary>
+
+| | |
+| --- | --- |
+| **Agent workspace analysis**<br>![Agent workspace analysis](docs/screenshots/screenshot-52.png) | **Review file, editor, and command actions**<br>![Review file, editor, and command actions](docs/screenshots/screenshot-53.png) |
+| **Generated code opened in an editor**<br>![Generated code opened in an editor](docs/screenshots/screenshot-54.png) | **Generated linked-list implementation**<br>![Generated linked-list implementation](docs/screenshots/screenshot-55.png) |
+| **Code usage example**<br>![Code usage example](docs/screenshots/screenshot-56.png) | **Backend tool implementation**<br>![Backend tool implementation](docs/screenshots/screenshot-57.png) |
+| **Backend note and PDF tools**<br>![Backend note and PDF tools](docs/screenshots/screenshot-58.png) |  |
+
+</details>
+
 ## Technology stack
 
 | Layer | Technologies |
