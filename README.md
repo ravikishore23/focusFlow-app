@@ -14,6 +14,14 @@ The project was previously named CleverFox. Some existing database names and loc
 - **Media tools:** music, Spotify integration, video sessions, and image or video backgrounds.
 - **Desktop workspace:** an Electron wrapper with local file and process integrations.
 
+## Architecture
+
+The diagram below outlines the client, React frontend, Express backend, database, file storage, real-time communication, and external integrations.
+
+![Focus Flow architecture diagram showing application layers and data flow](docs/architecture/focus-flow-architecture.png)
+
+The supplied diagram retains the earlier **CleverFox** name and includes planned components. Account authentication, email/SMS notifications, and some AI provider options shown here are not implemented in the current application. See the configuration and limitations below for current behavior.
+
 ## Screenshots
 
 Explore the Focus Flow workspace and its study tools. These screenshots were captured before the rename, so some window titles and labels still show CleverFox.
