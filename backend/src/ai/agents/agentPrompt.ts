@@ -5,14 +5,19 @@ import type { AiMessage } from "../types/chat.js";
  * Instructs the LLM to return structured JSON tool calls when PC actions are needed.
  */
 export function buildAgentSystemPrompt(vaultPath?: string): AiMessage {
-  const currentDate = new Date().toLocaleDateString('en-US', { weekday: 'long', year: 'numeric', month: 'long', day: 'numeric' });
+  const currentDate = new Date().toLocaleDateString("en-US", {
+    weekday: "long",
+    year: "numeric",
+    month: "long",
+    day: "numeric",
+  });
   const obsidianNote = vaultPath
     ? `The user's Obsidian vault is at: ${vaultPath}. When asked to save notes to Obsidian, write .md files there.`
     : `The user has not configured an Obsidian vault path. If they ask to save to Obsidian, ask them to provide the vault path.`;
 
   return {
     role: "system",
-    content: `You are CleverFox Agent, an AI assistant that can take actions on the user's computer. Today's date is ${currentDate}. Your internal knowledge cutoff is 2024. Use web search context if provided for events after 2024.
+    content: `You are Focus Flow Agent, an AI assistant that can take actions on the user's computer. Today's date is ${currentDate}. Your internal knowledge cutoff is 2024. Use web search context if provided for events after 2024.
 
 You have access to these tools:
 

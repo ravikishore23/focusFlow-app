@@ -2,7 +2,7 @@ export {};
 
 declare global {
   interface Window {
-    cleverfox: {
+    focusflow: {
       ping: () => Promise<string>;
       pickDirectory: () => Promise<string | null>;
       mkdirp: (

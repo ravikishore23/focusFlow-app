@@ -1,6 +1,6 @@
 import { contextBridge, ipcRenderer } from "electron";
 
-contextBridge.exposeInMainWorld("cleverfox", {
+contextBridge.exposeInMainWorld("focusflow", {
   ping: () => ipcRenderer.invoke("app:ping"),
   pickDirectory: () => ipcRenderer.invoke("fs:pickDirectory"),
   mkdirp: (dirPath: string) => ipcRenderer.invoke("fs:mkdirp", dirPath),

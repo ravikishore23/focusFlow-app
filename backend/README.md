@@ -1,6 +1,6 @@
-# cleverfox-backend
+# focusflow-backend
 
-A separate backend server for CleverFox.
+A separate backend server for Focus Flow.
 
 ## Setup
 

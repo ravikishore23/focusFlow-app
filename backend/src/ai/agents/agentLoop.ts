@@ -803,7 +803,7 @@ Rules:
         {
           role: "system",
           content:
-            "You are CleverFox, a study assistant. Generate well-structured Markdown content.\nUse proper headings (##, ###), bullet points, and organized sections.\nDo NOT mention saving, Obsidian, or file operations.",
+            "You are Focus Flow, a study assistant. Generate well-structured Markdown content.\nUse proper headings (##, ###), bullet points, and organized sections.\nDo NOT mention saving, Obsidian, or file operations.",
         },
         {
           role: "user",

@@ -55,13 +55,13 @@ export default function LoginPage({
           py={{ base: 7, md: 9 }}
         >
           <HStack gap={3} mb={6} justify={{ base: "center", md: "flex-start" }}>
-            <Image src="/guide-fox.png" alt="Clever Fox" boxSize="34px" />
+            <Image src="/guide-fox.png" alt="Focus Flow" boxSize="34px" />
             <Text
               fontFamily="'Passero One', ui-sans-serif"
               fontSize="28px"
               color="gray.900"
             >
-              clever Fox
+              Focus Flow
             </Text>
           </HStack>
 

@@ -25,7 +25,7 @@ export default function FloatingWidget({
 }: FloatingWidgetProps) {
   const widgetRef = useRef<HTMLDivElement | null>(null);
 
-  const storageKey = `cleverfox.widget.pos.${id}`;
+  const storageKey = `focusflow.widget.pos.${id}`;
 
   const [pos, setPos] = useState<WidgetPos>(() => {
     if (typeof window === "undefined") return defaultPos;

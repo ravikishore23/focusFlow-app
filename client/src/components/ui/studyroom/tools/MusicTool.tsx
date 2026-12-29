@@ -177,7 +177,7 @@ const BUILTIN_TRACKS: Track[] = [
 
 type WidgetPos = { x: number; y: number };
 
-const POS_STORAGE_KEY = "cleverfox.musicWidget.pos.v1";
+const POS_STORAGE_KEY = "focusflow.musicWidget.pos.v1";
 
 const BG_COLORS = [
   "#5C57C8", // Default Purple
@@ -207,7 +207,7 @@ export default function MusicTool({
   const widgetRef = useRef<HTMLDivElement | null>(null);
   const youTubePlayerRef = useRef<YouTubePlayer | null>(null);
   const pendingYouTubePlayRef = useRef(false);
-  const youTubeIframeId = "cleverfox-youtube-embed";
+  const youTubeIframeId = "focusflow-youtube-embed";
   const [selectedId, setSelectedId] = useState<string>(() => {
     try {
       const raw = window.localStorage.getItem("cf.music.selectedId");
@@ -748,7 +748,7 @@ export default function MusicTool({
           >
             <Image
               src="/music-fox.png"
-              alt="Clever Fox"
+              alt="Focus Flow"
               w="full"
               h="full"
               objectFit="cover"
@@ -758,7 +758,7 @@ export default function MusicTool({
           <Box flex="1" minW={0}>
             <Flex align="center" justify="space-between" mb={2}>
               <Text fontSize="sm" fontWeight="800">
-                clever Fox
+                Focus Flow
               </Text>
               <HStack gap={2}>
                 <Icon as={FaSpotify} boxSize={5} />

@@ -18,7 +18,7 @@ type User = {
 
 function isElectron(): boolean {
   // Exposed via Electron preload (see electron/preload.ts)
-  return typeof window !== "undefined" && Boolean((window as any).cleverfox);
+  return typeof window !== "undefined" && Boolean((window as any).focusflow);
 }
 
 function App() {

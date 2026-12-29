@@ -1,11 +1,11 @@
 {
-  "name": "cleverfox-backend",
+  "name": "focusflow-backend",
   "private": true,
   "version": "0.1.0",
   "type": "module",
   "scripts": {
     "dev": "tsx watch src/index.ts",
-    "playground:db": "tsx scripts/cleverfox_db.playground.ts",
+    "playground:db": "tsx scripts/focusflow_db.playground.ts",
     "build": "tsc -p tsconfig.json",
     "start": "node dist/index.js"
   },

@@ -1,10 +1,10 @@
 import "dotenv/config";
 import mongoose from "mongoose";
 function getMongoUri() {
-    // Prefer your existing env var(s). If none set, default to local cleverfox_db.
+    // Prefer your existing env var(s). If none set, default to local focusflow_db.
     return (process.env.MONGODB_URI ??
         process.env.MONGODB_URL ??
-        "mongodb://localhost:27017/cleverfox_db");
+        "mongodb://localhost:27017/focusflow_db");
 }
 async function main() {
     const mongoUri = getMongoUri();

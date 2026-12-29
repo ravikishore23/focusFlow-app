@@ -50,7 +50,7 @@ export default function LandingPage({
           <Flex align="center" flexDirection={"column"}>
             <Image
               src="/guide-fox.png"
-              alt="Clever Fox"
+              alt="Focus Flow"
               boxSize="65px"
               padding={1}
               position={"absolute"}
@@ -62,7 +62,7 @@ export default function LandingPage({
               fontSize={28}
               mt={11}
             >
-              clever Fox
+              Focus Flow
             </Text>
           </Flex>
 
@@ -168,7 +168,7 @@ export default function LandingPage({
               right={60}
               position="absolute"
               src="/fox.png"
-              alt="Clever Fox mascot"
+              alt="Focus Flow mascot"
               maxH={{ base: "180px", md: "350px" }}
               objectFit="contain"
             />

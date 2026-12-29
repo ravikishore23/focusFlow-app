@@ -39,7 +39,7 @@ export type TimerToolProps = {
   zIndex?: number;
 };
 
-const POS_STORAGE_KEY = "cleverfox.timerWidget.pos.v1";
+const POS_STORAGE_KEY = "focusflow.timerWidget.pos.v1";
 
 const BG_COLORS = [
   "#2E3A59", // Dark Blue

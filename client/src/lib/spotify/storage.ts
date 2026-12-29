@@ -1,6 +1,6 @@
-const TOKEN_KEY = "cleverfox.spotify.token";
-const PKCE_VERIFIER_KEY = "cleverfox.spotify.pkce.verifier";
-const STATE_KEY = "cleverfox.spotify.oauth.state";
+const TOKEN_KEY = "focusflow.spotify.token";
+const PKCE_VERIFIER_KEY = "focusflow.spotify.pkce.verifier";
+const STATE_KEY = "focusflow.spotify.oauth.state";
 
 export type SpotifyToken = {
   access_token: string;

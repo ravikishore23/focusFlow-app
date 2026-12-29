@@ -99,7 +99,7 @@ function createMainWindow() {
     minHeight: 800,
     show: false,
     backgroundColor: "#0f0f0f",
-    title: "Clever Fox – Study Room",
+    title: "Focus Flow – Study Room",
     webPreferences: {
       preload: path.join(__dirname, "preload.cjs"),
       contextIsolation: true,
